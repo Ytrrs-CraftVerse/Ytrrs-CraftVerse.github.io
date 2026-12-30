@@ -9,7 +9,7 @@
 <body>
   <header class="site-header">
     <div class="wrap site-header__inner">
-      <a class="site-header__brand" href="index.html">Vedant Jha<span class="brand-dot">.</span></a>
+      <a class="site-header__brand" href="index.html">Vedant Jha</a>
       <button class="site-header__toggle" aria-expanded="false" aria-controls="site-nav" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul>
@@ -62,61 +62,61 @@
     <h2>Currently Building</h2>
 
     <article class="card" data-tags="systems">
-      <div class="card__header"><h3>SnapFS – Copy-on-Write Userspace Filesystem</h3><span class="badge badge--building">Building · SWE</span></div>
+      <div class="card__header"><h3>SnapFS – Copy-on-Write Userspace Filesystem</h3><span class="badge badge--plan">Building · SWE</span></div>
       <p class="card__desc">FUSE-mounted userspace filesystem with content-addressed block deduplication, O(1) snapshots, and Merkle-tree integrity verification.</p>
       <div class="badges"><span class="badge">C++17</span><span class="badge">FUSE</span><span class="badge">Merkle Trees</span><span class="badge">POSIX</span></div>
     </article>
 
     <article class="card" data-tags="systems">
-      <div class="card__header"><h3>TraceDiff – Deterministic Execution Recorder</h3><span class="badge badge--building">Building · SWE</span></div>
+      <div class="card__header"><h3>TraceDiff – Deterministic Execution Recorder</h3><span class="badge badge--plan">Building · SWE</span></div>
       <p class="card__desc">Linux ptrace execution recorder capturing syscall/register snapshots with divergence diffing and ELF symbol resolution.</p>
       <div class="badges"><span class="badge">C++17</span><span class="badge">ptrace</span><span class="badge">x86-64</span><span class="badge">ELF</span></div>
     </article>
 
     <article class="card" data-tags="systems">
-      <div class="card__header"><h3>ShardLease – Distributed Lease &amp; Fencing-Token Coordinator</h3><span class="badge badge--building">Building · Backend</span></div>
+      <div class="card__header"><h3>ShardLease – Distributed Lease &amp; Fencing-Token Coordinator</h3><span class="badge badge--plan">Building · Backend</span></div>
       <p class="card__desc">Leader-election and TTL lease coordinator issuing monotonically increasing fencing tokens to prevent split-brain writes.</p>
       <div class="badges"><span class="badge">TypeScript</span><span class="badge">Raft-lite</span><span class="badge">PostgreSQL</span><span class="badge">Redis</span></div>
     </article>
 
     <article class="card" data-tags="systems">
-      <div class="card__header"><h3>ReplayBus – Transactional Outbox CDC Relay</h3><span class="badge badge--building">Building · Backend</span></div>
+      <div class="card__header"><h3>ReplayBus – Transactional Outbox CDC Relay</h3><span class="badge badge--plan">Building · Backend</span></div>
       <p class="card__desc">PostgreSQL logical-decoding outbox relay enforcing backward-compatible schemas, exactly-once deduplication, and dead-letter replay.</p>
       <div class="badges"><span class="badge">Node.js</span><span class="badge">PostgreSQL</span><span class="badge">Redis Streams</span></div>
     </article>
 
     <article class="card" data-tags="ai">
-      <div class="card__header"><h3>SpecDecode – Speculative Decoding Engine</h3><span class="badge badge--building">Building · ML</span></div>
+      <div class="card__header"><h3>SpecDecode – Speculative Decoding Engine</h3><span class="badge badge--plan">Building · ML</span></div>
       <p class="card__desc">Draft-and-verify speculative decoding pairing a quantized draft model with a target LLM via exact rejection sampling.</p>
       <div class="badges"><span class="badge">Python</span><span class="badge">PyTorch</span><span class="badge">HuggingFace</span><span class="badge">Ollama</span></div>
     </article>
 
     <article class="card" data-tags="ai">
-      <div class="card__header"><h3>GraphMem – Bi-Temporal Knowledge-Graph Agent Memory</h3><span class="badge badge--building">Building · AI Agents</span></div>
+      <div class="card__header"><h3>GraphMem – Bi-Temporal Knowledge-Graph Agent Memory</h3><span class="badge badge--plan">Building · AI Agents</span></div>
       <p class="card__desc">Episodic memory layer tracking event time and ingestion time for fact invalidation with hybrid pgvector retrieval.</p>
       <div class="badges"><span class="badge">Python</span><span class="badge">LangGraph</span><span class="badge">pgvector</span><span class="badge">PostgreSQL</span></div>
     </article>
 
     <article class="card" data-tags="data">
-      <div class="card__header"><h3>IcebergCompact – Lakehouse Compaction &amp; Z-Order Engine</h3><span class="badge badge--building">Building · Data</span></div>
+      <div class="card__header"><h3>IcebergCompact – Lakehouse Compaction &amp; Z-Order Engine</h3><span class="badge badge--plan">Building · Data</span></div>
       <p class="card__desc">Bin-packs fragmented Parquet files and rewrites Z-ordered layouts for partition pruning and faster DuckDB scans.</p>
       <div class="badges"><span class="badge">Python</span><span class="badge">Apache Iceberg</span><span class="badge">DuckDB</span><span class="badge">Parquet</span></div>
     </article>
 
     <article class="card" data-tags="data">
-      <div class="card__header"><h3>eBPF-NetWatch – Kernel Container Latency Profiler</h3><span class="badge badge--building">Building · DevOps</span></div>
+      <div class="card__header"><h3>eBPF-NetWatch – Kernel Container Latency Profiler</h3><span class="badge badge--plan">Building · DevOps</span></div>
       <p class="card__desc">Zero-instrumentation eBPF tracepoints capturing TCP retransmits, DNS drops, and p99 RTT exported to Prometheus and Grafana.</p>
       <div class="badges"><span class="badge">Linux</span><span class="badge">eBPF</span><span class="badge">Prometheus</span><span class="badge">Grafana</span></div>
     </article>
 
     <article class="card" data-tags="security">
-      <div class="card__header"><h3>FuzzContract – Stateful OpenAPI BOLA/IDOR Fuzzer</h3><span class="badge badge--building">Building · AppSec</span></div>
+      <div class="card__header"><h3>FuzzContract – Stateful OpenAPI BOLA/IDOR Fuzzer</h3><span class="badge badge--plan">Building · AppSec</span></div>
       <p class="card__desc">Chains multi-step OpenAPI calls with cross-tenant JWT swaps to surface BOLA/IDOR leaks and shrink minimal reproducers.</p>
       <div class="badges"><span class="badge">Python</span><span class="badge">OpenAPI</span><span class="badge">JWT</span><span class="badge">OWASP API</span></div>
     </article>
 
     <article class="card" data-tags="security ai">
-      <div class="card__header"><h3>PromptShield – Taint-Aware LLM Injection Firewall</h3><span class="badge badge--building">Building · AI Sec</span></div>
+      <div class="card__header"><h3>PromptShield – Taint-Aware LLM Injection Firewall</h3><span class="badge badge--plan">Building · AI Sec</span></div>
       <p class="card__desc">Inline proxy applying taint tags to retrieved context to block unauthorized egress tool calls, paired with canary tokens and PII redaction.</p>
       <div class="badges"><span class="badge">Python</span><span class="badge">FastAPI</span><span class="badge">Ollama</span><span class="badge">TypeScript</span></div>
     </article>
