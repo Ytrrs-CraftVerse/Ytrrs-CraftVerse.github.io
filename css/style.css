@@ -11,6 +11,8 @@
   --badge-text: #126c7a;
   --built-bg: #e6f6ec;
   --built-text: #146c38;
+  --building-bg: #fef3c7;
+  --building-text: #92400e;
   --plan-bg: #f1f5f9;
   --plan-text: #475569;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -80,6 +82,7 @@ li { margin-bottom: 0.35rem; }
   color: var(--text-primary);
 }
 .site-header__brand:hover { color: var(--accent); text-decoration: none; }
+.brand-dot { color: var(--accent); }
 
 .site-nav ul {
   display: flex;
@@ -229,6 +232,7 @@ li { margin-bottom: 0.35rem; }
   color: var(--badge-text);
 }
 .badge--built { background: var(--built-bg); color: var(--built-text); font-weight: 600; }
+.badge--building { background: var(--building-bg); color: var(--building-text); font-weight: 600; }
 .badge--plan { background: var(--plan-bg); color: var(--plan-text); }
 
 /* Spotlight box */
