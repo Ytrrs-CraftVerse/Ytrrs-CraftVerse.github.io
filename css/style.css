@@ -219,7 +219,7 @@ li { margin-bottom: 0.35rem; }
 .card__meta { font-size: 0.85rem; color: var(--text-secondary); }
 .card__desc { font-size: 0.94rem; color: var(--text-primary); margin-bottom: 0.55rem; }
 
-.badges { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.badges, .badge-group { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.85rem; }
 .badge {
   font-size: 0.76rem;
   font-weight: 500;
