@@ -99,9 +99,7 @@ li { margin-bottom: 0.35rem; }
 .site-nav a:hover { color: var(--accent); text-decoration: none; }
 .nav-key {
   font-weight: 800;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1.5px;
+  color: var(--accent);
 }
 .site-nav a[aria-current="page"] { color: var(--accent); font-weight: 600; }
 .site-nav a[aria-current="page"]::after {

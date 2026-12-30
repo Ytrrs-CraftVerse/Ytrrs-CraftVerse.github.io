@@ -27,7 +27,8 @@ if (filterBtns.length && filterItems.length) {
 
 // Single-key navigation shortcuts (case-insensitive / Caps Lock safe)
 const SHORTCUTS = {
-  h: "index.html",
+  v: "index.html", // Vedant Jha (Home)
+  h: "index.html", // Home fallback
   p: "projects.html",
   e: "experience.html",
   a: "about.html",
@@ -50,9 +51,9 @@ document.addEventListener("keydown", (event) => {
   window.location.href = dest;
 });
 
-// Add hover tooltips and visually bold/underline each shortcut letter
+// Add hover tooltips and visually bold each shortcut letter
 const HINTS = {
-  "index.html": { title: "Home (H)" },
+  "index.html": { title: "Home (V)", html: '<span class="nav-key">V</span>edant Jha' },
   "projects.html": { title: "Projects (P)", html: '<span class="nav-key">P</span>rojects' },
   "experience.html": { title: "Experience (E)", html: '<span class="nav-key">E</span>xperience' },
   "about.html": { title: "About Me (A)", html: '<span class="nav-key">A</span>bout Me' },
@@ -64,7 +65,7 @@ document.querySelectorAll(".site-header__brand, .site-nav a").forEach((el) => {
   const info = HINTS[href];
   if (!info) return;
   el.title = info.title;
-  if (info.html && el.closest(".site-nav")) {
+  if (info.html) {
     el.innerHTML = info.html;
   }
 });
