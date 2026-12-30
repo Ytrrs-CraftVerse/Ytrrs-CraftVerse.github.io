@@ -32,7 +32,7 @@ const SHORTCUTS = {
   e: "experience.html",
   a: "about.html",
   c: "coursework.html",
-  m: "contact.html", // Mail / Contact (avoids conflict with C for Coursework)
+  i: "contact.html", // Contact Info
 };
 
 document.addEventListener("keydown", (event) => {
@@ -50,16 +50,21 @@ document.addEventListener("keydown", (event) => {
   window.location.href = dest;
 });
 
-// Add hover tooltips showing each page shortcut
+// Add hover tooltips and visually bold/underline each shortcut letter
 const HINTS = {
-  "index.html": "Home (H)",
-  "projects.html": "Projects (P)",
-  "experience.html": "Experience (E)",
-  "about.html": "About Me (A)",
-  "coursework.html": "Coursework (C)",
-  "contact.html": "Contact (M)",
+  "index.html": { title: "Home (H)" },
+  "projects.html": { title: "Projects (P)", html: '<span class="nav-key">P</span>rojects' },
+  "experience.html": { title: "Experience (E)", html: '<span class="nav-key">E</span>xperience' },
+  "about.html": { title: "About Me (A)", html: '<span class="nav-key">A</span>bout Me' },
+  "coursework.html": { title: "Coursework (C)", html: '<span class="nav-key">C</span>oursework' },
+  "contact.html": { title: "Contact Info (I)", html: 'Contact <span class="nav-key">I</span>nfo' },
 };
 document.querySelectorAll(".site-header__brand, .site-nav a").forEach((el) => {
   const href = el.getAttribute("href");
-  if (HINTS[href]) el.title = HINTS[href];
+  const info = HINTS[href];
+  if (!info) return;
+  el.title = info.title;
+  if (info.html && el.closest(".site-nav")) {
+    el.innerHTML = info.html;
+  }
 });
